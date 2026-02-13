@@ -13,17 +13,17 @@ import { VALENTINE_QUIZ_QUESTIONS, pickRoundQuestions, ROUND_SIZE, type QuizQues
 const GhostCursor = dynamic(() => import("@/components/GhostCursor"), { ssr: false });
 
 const CUTE_MESSAGES = [
-  "Are you sure? 🥺",
-  "Pretty please?",
-  "I'll make you pancakes every Sunday!",
+  "Baby Pease? 🥺",
+  "Maa press yes already, please?",
+  "I'll send you a dick pick",
   "Think about it... 💕",
   "You're breaking my heart (say yes!)",
-  "The button is shrinking... just like my hope... 😭",
+  "The button is shrinking... just like my cock in cold... 😭",
   "Okay okay, one more try? 💖",
   "Yes is right there! 👉",
   "I made this whole website for you!",
-  "Say yes and I'll never let you go 💕",
-  "Pleeease? 🥹",
+  "Say no again and I'll start gambling addictioin",
+  "Peeease? 🥹",
   "You know you want to...",
   "I'm not giving up! 💪",
   "Yes would make me the happiest person ever",
